@@ -7,5 +7,11 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "anant",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
 }
