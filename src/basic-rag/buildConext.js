@@ -1,11 +1,17 @@
-export async function buildContext(retriveChunks){
-    const{filepath,chunk,paraIndex}=retriveChunks.payload;
-    const context = retriveChunks.map((chunk,index)=>{
-        return   `File:${filepath} - ParaIndex:${paraIndex} - '${chunk}'`
-          
-        
-    });
-    return context.join("\n\n")
 
+export function buildContext(retriveChunks) {
 
+    const context = retriveChunks.map((item) => {
+
+        const { filepath, chunk, paraIndex } = item.payload;
+
+        return `
+Source: ${filepath}
+Paragraph: ${paraIndex}
+Content: ${chunk}
+        `;
+
+    }).join("\n\n");
+
+    return context;
 }
