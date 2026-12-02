@@ -1,21 +1,23 @@
-import OpenAI from  "openai";
-import dotenv from "dotenv";
 
-dotenv.config();
+import { GoogleGenAI } from "@google/genai";
+import "dotenv/config";
 
-const openai= new OpenAI({
-     apiKey: process.env.OPENAI_API_KEY
-})
+const ai = new GoogleGenAI({
+    apiKey: process.env.GEMINI_API_KEY,
+    vertexai: false
+});
 
-export async function createEmbedding(chunks){
+export async function createEmbedding(chunks) {
 
-      const embedding = await openai.embeddings.create({
-        model: "text-embedding-3-small",
-        input: chunks,
+    const response = await ai.models.embedContent({
+        model: "gemini-embedding-001",
+        contents: chunks,
         dimensions:1536,
-        encoding_format:"float"
-    });
-    console.log(embedding);
-    return embedding;
 
+    });
+   return response.embeddings.map((item, index) => ({
+    id: index,
+    text: chunks[index],
+    embedding: item.values
+}));
 }

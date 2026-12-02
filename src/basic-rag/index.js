@@ -7,7 +7,7 @@ const filepath = "./src/docs/01_company_information.txt";
 
 //read the file content
 const data = await readFileContent(filepath);
-console.log(data);
+// console.log(data);
 
 
 //chunk the data into smaller chunks
@@ -15,3 +15,4 @@ const chunks= chunkDocs(data);
 
 //create embedding 
 const embedding = await createEmbedding(chunks);
+console.log( embedding);
