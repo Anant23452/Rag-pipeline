@@ -14,5 +14,9 @@ const releventChunks= await retriveChunks(queryVector);
 const context = await buildContext(releventChunks);
 // console.log("Context:",context);
 
-const response = await generateResponse(context,query);
+const response = await generateResponse(query, context);
 console.log("Response",response);
+
+
+
+
