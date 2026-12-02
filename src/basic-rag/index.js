@@ -1,3 +1,17 @@
-import { readFile } from "node:fs/promises";
-const data = await readFile("./src/docs/01_company_information.txt");
-console.log(data.toString());
+import { chunkDocs } from "./chunkDocs.js";
+import { createEmbedding } from "./createEmbedding.js";
+import { readFileContent } from "./loadData.js";
+
+//example usage
+const filepath = "./src/docs/01_company_information.txt";
+
+//read the file content
+const data = await readFileContent(filepath);
+console.log(data);
+
+
+//chunk the data into smaller chunks
+const chunks= chunkDocs(data);
+
+//create embedding 
+const embedding = await createEmbedding(chunks);
