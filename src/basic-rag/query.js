@@ -1,9 +1,11 @@
-import { createEmbedding } from "./createEmbedding";
-import { retriveChunks } from "./retriveChunks";
+import { createEmbedding } from "./createEmbedding.js";
+import { retriveChunks } from "./retriveChunks.js";
 
-const query = "What is the price of the Pro plan?";
+const query = "What is the company information?";
 
-const [embedding] = await createEmbedding([query]);
+const embedding= await createEmbedding([query]);
 
-const releventChunks= await retriveChunks(embedding);
+const queryVector = embedding[0].embedding;
+
+const releventChunks= await retriveChunks(queryVector);
 console.log(releventChunks);
