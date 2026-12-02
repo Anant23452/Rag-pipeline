@@ -1,0 +1,24 @@
+NOVADESK AI - PRODUCTS AND PRICING
+
+This document describes fictional NovaDesk Assistant subscription plans. All prices are in Indian rupees (INR) and exclude applicable taxes. Message allowances reset at the beginning of each monthly billing cycle.
+
+Free Plan
+The Free plan costs Rs. 0 per month. It includes 100 AI messages per month, one chatbot, and storage for up to 5 documents. The maximum size of an individual uploaded file is 2 MB. Free users receive community support.
+
+Starter Plan
+The Starter plan costs Rs. 499 per month. It includes 2,000 AI messages per month, 3 chatbots, and storage for up to 50 documents. The maximum size of an individual uploaded file is 10 MB. Starter users receive email support.
+
+Pro Plan
+The Pro plan costs Rs. 1,499 per month. It includes 10,000 AI messages per month, 10 chatbots, and storage for up to 500 documents. The maximum size of an individual uploaded file is 25 MB. Pro users receive priority email support and access to chatbot analytics and conversation history.
+
+Enterprise Plan
+The Enterprise plan has custom pricing based on the customer's requirements. It offers customizable message limits, dedicated account management, single sign-on (SSO), and custom integrations. Enterprise customers must contact the sales team to obtain a quotation.
+
+Annual Subscription Discount
+Starter and Pro customers receive a 20 percent discount on the total subscription price when they pay annually. The Free and Enterprise plans do not qualify for this standard annual discount.
+
+Subscription Upgrades
+Customers can upgrade their plan at any time from the billing dashboard. Higher plan limits become available after successful payment. Downgrades take effect at the end of the current paid subscription period.
+
+Supported File Formats
+All plans support TXT, PDF, DOCX, and Markdown files. The number of allowed documents and maximum file size depend on the selected plan.

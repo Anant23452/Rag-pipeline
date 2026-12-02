@@ -1,0 +1,20 @@
+NOVADESK AI - COMPANY INFORMATION
+
+NovaDesk AI is a fictional software company created for testing a Retrieval-Augmented Generation (RAG) system. All company details in this knowledge base are invented for educational purposes.
+
+Company Overview
+NovaDesk AI was founded on 15 March 2024 by Arjun Mehta and Priya Sharma. Its headquarters is in Bengaluru, Karnataka, India. The company's mission is to help small businesses automate repetitive customer support tasks using artificial intelligence.
+
+Main Product
+The main product is NovaDesk Assistant, an AI-powered customer support chatbot. Businesses can upload their own documents, including TXT and PDF files, and create a chatbot that answers questions using those documents. The chatbot can be embedded into a business website.
+
+Technology
+NovaDesk Assistant uses a Retrieval-Augmented Generation (RAG) architecture. Uploaded documents are divided into smaller chunks. Each chunk is converted into a numerical representation called an embedding and stored in a vector database. When a customer asks a question, the system retrieves relevant chunks and sends them to a large language model to generate a grounded answer.
+
+The fictional platform uses React for the frontend, Node.js and Express for the backend, PostgreSQL for account data, and Qdrant for vector storage.
+
+Target Customers
+NovaDesk AI serves small businesses, educational institutions, e-commerce stores, and independent developers. Its platform is designed for teams that want to deploy a chatbot without building an entire AI system from scratch.
+
+Supported Languages
+NovaDesk Assistant supports English, Hindi, Spanish, and French. The system attempts to respond in the language used by the customer, provided that language is supported.

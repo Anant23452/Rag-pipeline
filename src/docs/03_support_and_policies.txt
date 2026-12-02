@@ -1,0 +1,26 @@
+NOVADESK AI - CUSTOMER SUPPORT AND POLICIES
+
+This document describes fictional customer support procedures and policies for NovaDesk Assistant.
+
+Customer Support
+Email support is available at support@novadesk.example. This is a fictional email address and cannot receive messages. Standard support hours are Monday to Friday, 9:00 AM to 6:00 PM Indian Standard Time (IST), excluding public holidays.
+
+Starter customers receive an initial email response within 24 business hours. Pro customers receive an initial response within 4 business hours. Free customers can use the community support forum. Enterprise support response times depend on the customer's agreement.
+
+Refund Policy
+A first-time paid subscriber can request a full refund within 7 calendar days of the initial subscription payment, provided the subscriber has used fewer than 100 AI messages. Renewal payments are not eligible under this standard refund policy. Approved refunds are processed within 5 to 7 business days.
+
+Cancellation Policy
+Customers can cancel their subscription from Settings > Billing > Cancel Subscription. After cancellation, paid features remain available until the end of the current billing period. The account then moves to the Free plan, with Free plan usage limits.
+
+Data Privacy and Deletion
+Uploaded documents are encrypted during transmission and while stored. NovaDesk AI does not use customer-uploaded documents to train its general-purpose AI models. Customers can request permanent account deletion from Settings > Privacy > Delete Account. The account and associated stored documents are deleted within 30 calendar days of the request.
+
+Password Reset
+Users who forget their password can select Forgot Password on the login page and enter their registered email address. The password reset link expires after 30 minutes.
+
+Troubleshooting Document Uploads
+If a document upload fails, users should check whether the file format is supported and whether the file size exceeds their subscription limit. Password-protected PDF files must be unlocked before uploading. Users should also verify that their internet connection is active.
+
+Knowledge Base Updates
+When a user replaces an uploaded document, the system reprocesses the document and updates its search index. Changes normally become available to the chatbot within 5 minutes.
