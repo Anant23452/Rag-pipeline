@@ -16,7 +16,7 @@ const chunks= chunkDocs(data);
 
 //create embedding 
 const embedding = await createEmbedding(chunks);
-console.log( embedding);
+// console.log( embedding);
 
 //storing embedding into db
 await storeEmbedding(filepath,chunks,embedding);

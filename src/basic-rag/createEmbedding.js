@@ -10,11 +10,13 @@ const ai = new GoogleGenAI({
 export async function createEmbedding(chunks) {
 
     const response = await ai.models.embedContent({
-        model: "gemini-embedding-001",
-        contents: chunks,
-        dimensions:1536,
-
-    });
+    model: "gemini-embedding-001",
+    contents: chunks,
+    config: {
+        outputDimensionality: 1536,
+        taskType: "RETRIEVAL_DOCUMENT"
+    }
+});
    return response.embeddings.map((item, index) => ({
     id: index,
     text: chunks[index],
