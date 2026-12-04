@@ -3,6 +3,7 @@ import { createEmbedding } from "./createEmbedding.js";
 import { generateResponse } from "./generateResponse.js";
 import { retrivalBm25 } from "./retriveBm25.js";
 import { retriveChunks } from "./retriveChunks.js";
+import { rrf } from "./rrf.js";
 
 const query = "What is the company information?";
 

@@ -1,12 +1,17 @@
 import { chunkDocs } from "./chunkDocs.js";
+import { Filepaths } from "./config.js";
 import { createEmbedding } from "./createEmbedding.js";
 import { readFileContent } from "./loadData.js";
 import {storeEmbedding} from "./storeEmbedding.js";
 
 //example usage
-const filepath = "./src/docs/01_company_information.txt";
+for(const filepath of Filepaths){
+ await processFile(filepath);
 
-//read the file content
+}
+
+async function  processFile(filepath){
+    //read the file content
 const data = await readFileContent(filepath);
 // console.log(data);
 
@@ -20,3 +25,4 @@ const embedding = await createEmbedding(chunks);
 
 //storing embedding into db
 await storeEmbedding(filepath,chunks,embedding);
+}

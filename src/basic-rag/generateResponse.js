@@ -28,12 +28,21 @@ export async function generateResponse(query, context) {
     Answer:
     `;
 
+   try {
     const response = await ai.models.generateContent({
         model: "gemini-3.5-flash-lite",
         contents: prompt
     });
-
     return response.text;
+} catch (err) {
+    if (err.status !== 503) throw err;
+    const fallback = await ai.models.generateContent({
+        model: "gemini-2.5-flash-lite",
+        contents: prompt
+    });
+    return fallback.text;
+}
+    
 }
 
 

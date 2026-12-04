@@ -1,7 +1,7 @@
 
 import { GoogleGenAI } from "@google/genai";
 import "dotenv/config";
-import { EMBEDDING_MODEL, VECTOR_DIMENSION } from "./config";
+import { EMBEDDING_MODEL, VECTOR_DIMENSION } from "./config.js";
 
 
 const ai = new GoogleGenAI({
