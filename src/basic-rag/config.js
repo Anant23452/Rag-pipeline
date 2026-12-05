@@ -6,6 +6,6 @@ export const EMBEDDING_MODEL ="gemini-embedding-001"
 
 export const Filepaths=[
     "./src/docs/01_company_information.txt",
-    "./src/docs/02_product_information.txt",
-    "./src/docs/03_services_information.txt"
+    "./src/docs/02_products_and_pricing.txt",
+    "./src/docs/03_support_and_policies.txt"
 ]

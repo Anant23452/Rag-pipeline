@@ -1,25 +1,43 @@
-import { LocalTokenizer } from "@google/genai/tokenizer"
-import { chunkDocs } from "./chunkDocs.js"
-import { Filepaths } from "./config.js"
+import { chunkDocs } from "./chunkDocs.js";
+import { Filepaths } from "./config.js";
+import { readFileContent } from "./loadData.js";
+import { tokenizeForBM25 } from "./tokenizeText.js";
 
-export async function retrivalBm25(query){
-    const chunks = []
-    for(const filepath of Filepaths){
-        const paragraph = chunkDocs(await LocalTokenizer(filepath));
-        // console.log(paragraph)
+export async function retrivalBm25(query) {
+    const chunks = [];
 
-        for(const [index,text ] of paragraph.entries()){
+    for (const filepath of Filepaths) {
+
+        const data = await readFileContent(filepath);
+        const paragraphs = chunkDocs(data);
+
+        for (const [index, text] of paragraphs.entries()) {
+
             chunks.push({
-                payload:{
+                payload: {
                     text,
                     filepath,
-                    paragraphIndex:index+1 
+                    paragraphIndex: index + 1
                 },
-                tokens : tokenizeText(text)
-            })
-        }
-{
+                tokens: tokenizeForBM25(text)
+            });
 
-}    }
-console.log("chunks",chunks);
+        }
+    }
+    //using the query to tokenize 
+    const queryToken = tokenizeForBM25(query);
+    console.log("query tokens:",queryToken);
+
+    const N = chunks.length;
+    const termWeights = queryToken.map((term)=>{
+        const df = chunks.filter(chunk=> chunk.includes(term)).length;
+        const idf = Math.log((N-df+0.5)/(df+0.5));
+        return {term, idf};
+    })
+    console.log("term weight: termWeights ")
+
+    
 }
+
+// Temporary testing
+ retrivalBm25("what is my name ? ");

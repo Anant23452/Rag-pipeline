@@ -5,7 +5,7 @@ const STOP_WORDS = new Set([
   'this', 'to', 'was', 'will', 'with'
 ]);
 
- export async function tokenizeForBM25(text, removeStopWords = true) {
+export function tokenizeForBM25(text, removeStopWords = true) {
   if (!text) return [];
 
   // 1. Lowercase & strip accents/diacritics (e.g., "café" -> "cafe")
