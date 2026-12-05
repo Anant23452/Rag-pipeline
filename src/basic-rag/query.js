@@ -24,7 +24,7 @@ const releventChunks= await retriveChunks(queryVector);
 
 // rrf implementation 
 
-const rrfChunks = await rrf(bm25chunks,releventChunks);
+const rrfChunks = await rrf([bm25chunks,releventChunks],5);
 
 
 
